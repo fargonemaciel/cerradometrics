@@ -51,6 +51,18 @@ informação verdadeiramente pública.
 - `data/FONTES.md`: origem de cada arquivo (link, data do download, conteúdo).
 - `notebooks/`: análises exploratórias.
 
+## Custo e AWS
+- Conta AWS **pessoal**, paga pelo autor. Usar ao máximo os recursos gratuitos da AWS,
+  com preferência pelos de gratuidade permanente (always free).
+- Gratuito não é motivo para usar: serviço novo só entra quando resolver um problema
+  que já existe. Se o PC + Git resolve, não criar recurso na nuvem.
+- Antes de propor um serviço, conferir na página oficial e informar: tipo de gratuidade
+  (permanente, temporária ou crédito), limite, uso estimado e custo depois do limite.
+- Nunca criar, ampliar ou ativar recurso que possa gerar cobrança sem aprovação do autor.
+- Evitar recurso cobrado por hora ligado (ex.: endpoint do SageMaker). Preferir
+  execução sob demanda.
+- Custo fixo já aceito: uma instância Lightsail de 1 GB. Não criar outra.
+
 ## Visual
 - Terra `#A0442C` (primária), céu `#2F6FA8`, verde `#4F6B3A`, fundo `#F7F3EA`, texto `#1F2421`.
 - Séries de gráfico na ordem terra, céu, verde. Ipê só para destacar um valor:
