@@ -53,10 +53,18 @@ Origem de cada arquivo de `data/raw/` (fora do Git). Todos baixados em 18/12/202
   e da área rural. O percentual oficial exclui quem respondeu "não sabe".
 - **Cuidado:** o arquivo de domicílios retornava erro 404 no site do IPEDF em 18/12/2026.
 
+## Censo 2022: população por RA
+- **Órgão:** IBGE, agregados por subdistrito (no DF, o subdistrito é a RA).
+- **Arquivo:** `raw/ibge/Agregados_por_subdistritos_basico_BR_20260520.zip`.
+- **Link:** ftp://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_SubDistrito_csv/Agregados_por_subdistritos_basico_BR_20260520.zip
+- **SHA-256:** `e09b32cde22357a2588766c2b1360806850e1d7f5303f42fbfd33c4b65334f67`
+- **Leitura:** separador `;`, codificação `latin-1`. DF é `CD_MUN = 5300108`; a população
+  está em `v0001`.
+- **Conferência:** a soma das 33 RAs dá 2.817.381, o total oficial do DF.
+- **Uso:** testar se o resultado se mantém com a população rural incluída.
+
 ## Referências consultadas, não guardadas em `raw/`
 - **RA por região de saúde:** Relatório Anual 2024 da Região Oeste, SES-DF.
   https://info.saude.df.gov.br/wp-content/uploads/2025/05/05-RELATORIO-ANUAL-2024-OESTE.docx.pdf
 - **Total oficial de equipes:** Relatório de Gestão 2024, SES-DF.
   https://info.saude.df.gov.br/wp-content/uploads/2025/04/RGE-2024_VFinal.pdf
-- **Censo 2022 por RA:** IBGE, agregados por subdistrito (arquivo básico de 20/05/2026).
-  ftp://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_SubDistrito_csv/
