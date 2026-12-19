@@ -18,8 +18,9 @@ abertas, sempre com link para o dado bruto.
 
 ### O que vem primeiro
 
-**Saúde:** onde se concentram as reclamações sobre o SUS e sobre os planos
-de saúde no DF.
+**Saúde:** onde você mora no DF muda a saúde que você recebe? A primeira
+resposta olha para a oferta: quantos moradores há para cada equipe de saúde.
+Depois vêm o acesso e o resultado.
 
 ### Quem faz
 
@@ -30,6 +31,6 @@ do lugar onde eu vivo.
 
 col1, col2 = st.columns(2)
 col1.link_button(
-    "LinkedIn", "https://www.linkedin.com/in/fargonemaciel/", use_container_width=True
+    "LinkedIn", "https://www.linkedin.com/in/fargonemaciel/", width="stretch"
 )
-col2.link_button("GitHub", "https://github.com/fargonemaciel", use_container_width=True)
+col2.link_button("GitHub", "https://github.com/fargonemaciel", width="stretch")

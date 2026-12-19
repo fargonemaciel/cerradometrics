@@ -15,5 +15,5 @@ saude = st.Page(
 )
 sobre = st.Page("paginas/sobre.py", title="Sobre", icon=":material/info:")
 
-pg = st.navigation([inicio, saude, sobre])
+pg = st.navigation([inicio, saude, sobre], position="top")
 pg.run()
